@@ -28,7 +28,11 @@ Run `python -m unittest discover -s tests`.
 ## Limitations
 The score measures coverage of a fixed technical skill vocabulary, not ATS ranking or hiring probability. Scanned PDFs require OCR, which is not included. AI feedback can be inaccurate; never invent qualifications. Uploaded résumés are processed in memory and are not intentionally saved by the application. Use fictional résumés for demos. This prototype is intended for personal local use, not automated hiring decisions.
 
-Build and runtime testing pending.
+## Validation
+- Five unit tests passed locally on Windows (0 failures).
+- Manually verified PDF upload, text extraction, skill matching, score calculation and local Ollama feedback.
+- Example demo: 6 of 25 requested skills matched (24% coverage).
+- AI feedback may misstate dates, skills or achievements; verify every suggestion before use.
 
 ## Author
 [Lohith](https://github.com/Lohith483735)
