@@ -9,6 +9,14 @@ A local-first résumé feedback tool for job seekers. Compare a PDF résumé aga
 - Optional local LLM feedback
 - No paid API required
 
+## Screenshots
+
+### Dashboard
+![ResumeIQ dashboard](Screenshot%202026-12-14%20152659.png)
+
+### Skill analysis
+![Skill coverage and matched and missing skills](Screenshot%202026-12-14%20152954.png)
+
 ## Setup
 Python 3.10+ recommended.
 
